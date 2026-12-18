@@ -1,5 +1,9 @@
 # AEO Inspector for agencies
 
+[![Download AEO Inspector Compare (ZIP)](assets/download-skill.svg)](https://github.com/dario933/aeo-inspector-agency-skill/releases/download/v1.0.0/aeo-inspector-compare.zip)
+
+[Version 1.0.0](https://github.com/dario933/aeo-inspector-agency-skill/releases/tag/v1.0.0) · 4 KB · Markdown only · No API key required
+
 **Did the redesign hide the answer your customer came to find?**
 
 An admissions page can earn a higher technical score and still lose its application deadline from the HTML that arrives before JavaScript runs. Give this skill two redacted audit excerpts and a visitor's question. It returns a short client brief showing what changed, who should act and how to verify the fix.
@@ -13,6 +17,8 @@ An admissions page can earn a higher technical score and still lose its applicat
 3. Give your assistant the redacted findings and any relevant page-source observations. Keep private URLs, result links and personal details out of the prompt.
 
 ### Install in a compatible assistant
+
+If your assistant supports ZIP imports, upload the [skill ZIP](https://github.com/dario933/aeo-inspector-agency-skill/releases/download/v1.0.0/aeo-inspector-compare.zip) in its skills settings. You can also install it from the command line.
 
 ```sh
 npx skills add dario933/aeo-inspector-agency-skill --skill aeo-inspector-compare
